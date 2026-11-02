@@ -6,19 +6,20 @@
 
 ```text
 .
-├── 01_fetch_OR_genes.ipynb   # 按阶段运行的探索记录
 ├── README.md
 ├── LICENSE
-├── requirements.txt
 ├── .gitignore
-├── mart_export.txt          # 现有基因表导出，数据获取部分的输入
-├── data/
-│   ├── or_genes_clean.csv
-│   ├── summary.csv          # 已有对接汇总；绘图单元格当前使用手工录入数值
-│   ├── Receptor_coor.txt    # 手动记录的口袋中心坐标
-│   ├── *.fasta / *.nwk     # 序列与树文件
-│   ├── ligands/README.md    # 配体准备说明；结构文件需自行准备
-│   └── receptors/          # 结构下载位置；结构文件不随仓库发布
+├── summer_project/
+│    ├── 01_fetch_OR_genes.ipynb   # 按阶段运行的探索记录
+│    ├── requirements.txt
+│    ├── mart_export.txt          # 现有基因表导出，数据获取部分的输入
+│    ├── data/
+│         ├── or_genes_clean.csv
+│         ├── summary.csv          # 已有对接汇总；绘图单元格当前使用手工录入数值
+│         ├── Receptor_coor.txt    # 手动记录的口袋中心坐标
+│         ├── *.fasta / *.nwk     # 序列与树文件
+│         ├── ligands/README.md    # 配体准备说明；结构文件需自行准备
+│         └── receptors/          # 结构下载位置；结构文件不随仓库发布
 ├── figures/                # 已有图像
 └── or_tree*.pdf             # 已有系统发育树图
 ```
